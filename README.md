@@ -1,8 +1,18 @@
 # CourseMind
 
-CourseMind is a school-facing course agent platform MVP for course-aware Q&A, cited answers, teacher oversight, and RAG-first delivery.
+[![Quality Gates](https://github.com/kipp7/coursemind/actions/workflows/quality-gates.yml/badge.svg)](https://github.com/kipp7/coursemind/actions/workflows/quality-gates.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Next.js](https://img.shields.io/badge/Web-Next.js-000000.svg)](apps/web)
+[![TypeScript](https://img.shields.io/badge/Language-TypeScript-3178C6.svg)](apps/web)
+[![pnpm](https://img.shields.io/badge/Package-pnpm-F69220.svg)](package.json)
 
-The project starts with a Web demo, but its architecture is intended for a future platform with course spaces, role permissions, auditable retrieval, replaceable model providers, and optional private deployment.
+<p align="center">
+  <img src="docs/assets/branding/social-preview.png" alt="CourseMind course-aware AI agent platform" width="100%" />
+</p>
+
+CourseMind is a school-facing course agent platform for course-aware Q&A, cited answers, teacher oversight, and RAG-first delivery.
+
+This repository contains the public MVP: a Next.js Web demo plus architecture notes for course spaces, role permissions, auditable retrieval, replaceable model providers, and optional private deployment.
 
 ## Why It Exists
 
